@@ -3,7 +3,7 @@
 Ek simple social media web app jisme user signup/login kar sakte hain, post bana sakte hain, aur dusron ki posts like/comment kar sakte hain.
 
 ## Why I Built This
-Social media apps kaise kaam karte hain (authentication, database, feed), ye practically seekhne ke liye banaya.
+Social media apps kaise kaam karte hain (authentication, database, feed), ye practically seekhne ke liye hai
 
 ## Features
 - User signup aur login
